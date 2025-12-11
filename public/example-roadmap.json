@@ -1,0 +1,54 @@
+{
+  "title": "React Developer Roadmap",
+  "description": "Пошаговый план изучения React от основ до продвинутых тем.",
+  "items": [
+    {
+      "id": "react-basics",
+      "title": "Основы React",
+      "description": "Изучение JSX, компонентов, props и state.",
+      "status": "completed",
+      "links": [
+        {"title": "Документация React", "url": "https://react.dev/learn"},
+        {"title": "JSX в деталях", "url": "https://react.dev/learn/writing-markup-with-jsx"}
+      ]
+    },
+    {
+      "id": "hooks-intro",
+      "title": "Хуки: Введение",
+      "description": "Понимание useState и useEffect. Правила использования хуков.",
+      "status": "in-progress",
+      "links": [
+        "https://react.dev/reference/react/useState",
+        "https://react.dev/reference/react/useEffect"
+      ]
+    },
+    {
+      "id": "routing",
+      "title": "Маршрутизация",
+      "description": "Работа с React Router v6+. Создание SPA.",
+      "status": "not-started",
+      "links": [
+        "https://reactrouter.com/en/main"
+      ]
+    },
+    {
+      "id": "forms",
+      "title": "Работа с формами",
+      "description": "Контролируемые и неконтролируемые компоненты. Валидация.",
+      "status": "not-started"
+    },
+    {
+      "id": "context",
+      "title": "Context API",
+      "description": "Управление глобальным состоянием без Redux.",
+      "status": "not-started"
+    },
+    {
+      "id": "api-requests",
+      "title": "Работа с API",
+      "description": "Fetch, Axios, обработка ошибок и загрузки.",
+      "status": "not-started"
+    }
+  ]
+}
+
